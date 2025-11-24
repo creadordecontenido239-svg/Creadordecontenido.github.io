@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DescubreOfertas.ec — Ofertas Temu y más</title>
+  <meta name="description" content="DescubreOfertas.ec — las mejores ofertas de Temu y otras tiendas. Encuentra productos baratos con nuestros enlaces de afiliado." />
+  <meta name="keywords" content="ofertas, Temu, descuentos, compras inteligentes, afiliado, Ecuador" />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="DescubreOfertas.ec — Ofertas Temu y más">
+  <meta property="og:description" content="Encuentra las mejores ofertas en Temu y compra con nuestros enlaces de afiliado.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="">
+  <meta property="og:url" content="https://tudominio.com/">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"WebSite",
+    "name":"DescubreOfertas.ec",
+    "url":"https://tudominio.com/",
+    "description":"Ofertas y productos recomendados con enlaces de afiliado (Temu y más)."
+  }
+  </script>
+
+  <style>
+    :root{
+      --accent:#ff5a5f;
+      --muted:#6b7280;
+      --bg:#f7f7fb;
+      --card:#ffffff;
+      --radius:14px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#111;}
+    header{
+      background:linear-gradient(90deg, #0f172a 0%, #0f172a00 40%), url('https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=1400&q=60') center/cover no-repeat;
+      color:white;
+      padding:48px 16px;
+      border-bottom-left-radius:20px;
+      border-bottom-right-radius:20px;
+    }
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    .hero{
+      display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+    }
+    .hero h1{font-size:clamp(22px,4vw,36px);margin:0 0 8px}
+    .hero p{margin:0 0 16px;color:rgba(255,255,255,0.9)}
+    .cta{background:var(--accent);color:white;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,0.2)}
+    .secondary-cta{background:rgba(255,255,255,0.12);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;border:1px solid rgba(255,255,255,0.06)}
+    nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:12px}
+    .top-actions{display:flex;gap:10px;align-items:center}
+
+    main{padding:28px 0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    @media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:600px){.grid{grid-template-columns:1fr}}
+
+    .card{background:var(--card);border-radius:12px;padding:12px;box-shadow:0 6px 18px rgba(12,12,12,0.06);display:flex;flex-direction:column;gap:10px;min-height:260px}
+    .card img{width:100%;height:180px;object-fit:cover;border-radius:8px}
+    .product-title{font-weight:600;font-size:15px;color:#0f172a}
+    .price{font-weight:700;color:var(--accent);font-size:16px}
+    .buy-btn{display:inline-block;padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:700;background:linear-gradient(90deg,var(--accent),#ff7a72);color:white;text-align:center}
+
+    .categories{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+    .cat{background:white;padding:8px 12px;border-radius:999px;box-shadow:0 6px 12px rgba(0,0,0,0.04);cursor:pointer}
+
+    .section-title{font-size:18px;margin:8px 0 12px;color:#0f172a}
+    footer{padding:24px 0;color:var(--muted);font-size:14px}
+    .footer-grid{display:flex;gap:20px;flex-wrap:wrap;align-items:flex-start;justify-content:space-between}
+    .testimonial{background:linear-gradient(180deg,#fff, #fbfbfe);padding:12px;border-radius:12px;box-shadow:0 6px 12px rgba(0,0,0,0.03)}
+    .contact-form{display:flex;flex-direction:column;gap:8px;max-width:420px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid #e6e6f0}
+    .small{font-size:13px;color:var(--muted)}
+    .admin{background:#0f172a;color:white;padding:12px;border-radius:10px;margin:18px 0}
+    .admin label{display:block;margin-bottom:6px}
+    .admin input, .admin textarea{width:100%}
+    .share-row{display:flex;gap:8px;align-items:center}
+    .chip{padding:6px 10px;border-radius:999px;background:#fff;border:1px solid #eee;font-weight:600}
+
+    /* tiny responsive tweaks */
+    @media (max-width:480px){
+      .hero{flex-direction:column;align-items:flex-start}
+      header{padding:28px 12px}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="hero">
+      <div style="flex:1;min-width:240px">
+        <h1>DescubreOfertas.ec — Ofertas Temu y más</h1>
+        <p>Seleccionamos ofertas y productos con los mejores precios. Compra desde Temu con nuestros enlaces de afiliado y apoya el sitio.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="cta" href="#products">Ver ofertas</a>
+          <a class="secondary-cta" href="#contact">Contáctanos</a>
+        </div>
+        <nav style="margin-top:12px">
+          <a class="chip" href="#categories">Categorías</a>
+          <a class="chip" href="#reviews">Reseñas</a>
+          <a class="chip" href="#products">Productos</a>
+        </nav>
+      </div>
+      <div style="min-width:220px; text-align:right">
+        <div class="small">Síguenos</div>
+        <div class="top-actions" style="margin-top:8px">
+          <a href="#" aria-label="Instagram" style="color:white">Instagram</a>
+          <a href="#" aria-label="Facebook" style="color:white">Facebook</a>
+          <a href="#" aria-label="TikTok" style="color:white">TikTok</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- CATEGORIES -->
+  <section id="categories" style="margin-bottom:18px">
+    <div class="section-title">Categorías</div>
+    <div class="categories" id="category-list">
+      <button class="cat" data-cat="todas" onclick="filterCategory('todas')">Todas</button>
+      <button class="cat" data-cat="electronica" onclick="filterCategory('electronica')">Electrónica</button>
+      <button class="cat" data-cat="ropa" onclick="filterCategory('ropa')">Ropa</button>
+      <button class="cat" data-cat="hogar" onclick="filterCategory('hogar')">Hogar</button>
+      <button class="cat" data-cat="belleza" onclick="filterCategory('belleza')">Belleza</button>
+      <button class="cat" data-cat="accesorios" onclick="filterCategory('accesorios')">Accesorios</button>
+    </div>
+  </section>
+
+  <!-- ADMIN PANEL: add products (client-side) -->
+  <section class="admin" aria-label="Panel para agregar productos">
+    <strong>Agregar producto (solo cliente)</strong>
+    <p class="small">Rellena este formulario para añadir productos a la página. Los cambios sólo están en esta página (local) a menos que guardes los datos en tu servidor/BD.</p>
+    <form id="product-form" onsubmit="event.preventDefault(); addProductFromForm();">
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px">
+        <div>
+          <label>Título</label>
+          <input id="p-title" required placeholder="Nombre del producto">
+        </div>
+        <div>
+          <label>Precio</label>
+          <input id="p-price" required placeholder="USD 12.99">
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px">
+        <div>
+          <label>Categoría</label>
+          <select id="p-category">
+            <option value="electronica">Electrónica</option>
+            <option value="ropa">Ropa</option>
+            <option value="hogar">Hogar</option>
+            <option value="belleza">Belleza</option>
+            <option value="accesorios">Accesorios</option>
+          </select>
+        </div>
+        <div>
+          <label>Imagen (URL)</label>
+          <input id="p-image" placeholder="https://..." required>
+        </div>
+      </div>
+      <div style="margin-top:8px">
+        <label>Enlace de afiliado (URL)</label>
+        <input id="p-link" placeholder="https://temu.app/..." required>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:10px">
+        <button class="buy-btn" type="submit">Añadir producto</button>
+        <button type="button" onclick="resetProducts()" style="background:#eee;color:#111;border-radius:10px;padding:10px 12px">Restablecer demo</button>
+      </div>
+    </form>
+    <p class="small" style="margin-top:8px">
+      Nota: Si quieres que la web obtenga la imagen automáticamente desde el enlace, normalmente esto requiere un servidor para extraer la meta-etiqueta og:image (por CORS no siempre funciona en navegador). Por eso aquí se pide la URL de la imagen.
+    </p>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" style="margin-top:10px">
+    <div class="section-title">Ofertas destacadas</div>
+    <div class="grid" id="products-grid">
+      <!-- producto cards inyectadas por JS -->
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" style="margin-top:26px">
+    <div class="section-title">Reseñas de usuarios</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px">
+      <div class="testimonial">
+        <div style="font-weight:700">María P.</div>
+        <div class="small">"Buen precio y llegó tal como lo describen. Recomiendo."</div>
+      </div>
+      <div class="testimonial">
+        <div style="font-weight:700">Carlos G.</div>
+        <div class="small">"Fácil de usar la página y los enlaces funcionan perfecto."</div>
+      </div>
+      <div class="testimonial">
+        <div style="font-weight:700">Ana R.</div>
+        <div class="small">"Encontré justo lo que buscaba y a buen precio."</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="margin-top:26px">
+    <div class="section-title">Contacto</div>
+    <div style="display:flex;gap:20px;flex-wrap:wrap">
+      <form class="contact-form" onsubmit="event.preventDefault(); contactSubmit();">
+        <input id="c-name" placeholder="Nombre" required>
+        <input id="c-email" type="email" placeholder="Correo" required>
+        <textarea id="c-message" rows="4" placeholder="Mensaje" required></textarea>
+        <div style="display:flex;gap:8px">
+          <button class="buy-btn" type="submit">Enviar mensaje</button>
+          <a href="https://wa.me/593XXXXXXXXX" target="_blank" rel="noopener" class="secondary-cta">WhatsApp</a>
+        </div>
+        <div id="contact-msg" class="small" style="margin-top:8px"></div>
+      </form>
+
+      <div style="min-width:240px">
+        <div class="small" style="margin-bottom:8px">Síguenos en</div>
+        <div style="display:flex;gap:8px">
+          <a href="#" class="chip">Instagram</a>
+          <a href="#" class="chip">Facebook</a>
+          <a href="#" class="chip">TikTok</a>
+        </div>
+        <div style="margin-top:20px" class="small">
+          Dirección: Quito, Ecuador<br>
+          Correo: contacto@tudominio.com
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <strong>DescubreOfertas.ec</strong>
+        <div class="small">Promovemos productos con enlaces de afiliado. Gracias por apoyar el proyecto.</div>
+      </div>
+      <div>
+        <div style="font-weight:700">Compartir</div>
+        <div class="share-row" style="margin-top:8px">
+          <button onclick="sharePage('facebook')">Facebook</button>
+          <button onclick="sharePage('twitter')">Twitter</button>
+          <button onclick="sharePage('wa')">WhatsApp</button>
+        </div>
+      </div>
+      <div>
+        <div style="font-weight:700">Legal</div>
+        <div class="small" style="margin-top:8px">
+          <a href="#" style="color:inherit">Política de privacidad</a><br>
+          <a href="#" style="color:inherit">Términos y condiciones</a>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:18px" class="small">© <span id="year"></span> DescubreOfertas.ec — Todos los derechos reservados</div>
+  </div>
+</footer>
+
+<script>
+  // Demo productos iniciales (puedes editarlos o eliminarlos)
+  const demoProducts = [
+    {
+      id: cryptoRandomId(),
+      title: "Auriculares Bluetooth plegables",
+      price: "USD 12.99",
+      image: "https://images.unsplash.com/photo-1518441902117-0c45d6b2d9f0?auto=format&fit=crop&w=800&q=60",
+      link: "https://temu.app/example-affiliate-link-1",
+      category: "electronica"
+    },
+    {
+      id: cryptoRandomId(),
+      title: "Camiseta deportiva hombre",
+      price: "USD 8.50",
+      image: "https://images.unsplash.com/photo-1520975698510-5b17d1b7e86d?auto=format&fit=crop&w=800&q=60",
+      link: "https://temu.app/example-affiliate-link-2",
+      category: "ropa"
+    },
+    {
+      id: cryptoRandomId(),
+      title: "Organizador de cocina",
+      price: "USD 7.20",
+      image: "https://images.unsplash.com/photo-1586201375761-83865001e0a8?auto=format&fit=crop&w=800&q=60",
+      link: "https://temu.app/example-affiliate-link-3",
+      category: "hogar"
+    }
+  ];
+
+  // Carga inicial: desde localStorage si existe (persistencia simple)
+  let products = loadProducts();
+
+  function cryptoRandomId(){ return 'p_' + Math.random().toString(36).slice(2,9); }
+
+  function loadProducts(){
+    try{
+      const raw = localStorage.getItem('df_products');
+      if(raw) return JSON.parse(raw);
+    }catch(e){}
+    // set demo
+    localStorage.setItem('df_products', JSON.stringify(demoProducts));
+    return demoProducts.slice();
+  }
+
+  function saveProducts(){
+    localStorage.setItem('df_products', JSON.stringify(products));
+  }
+
+  function resetProducts(){
+    if(confirm('Restablecer los productos de demostración (sobrescribirá los cambios locales)?')){
+      products = demoProducts.slice();
+      saveProducts();
+      renderProducts();
+    }
+  }
+
+  function addProductFromForm(){
+    const title = document.getElementById('p-title').value.trim();
+    const price = document.getElementById('p-price').value.trim();
+    const image = document.getElementById('p-image').value.trim();
+    const link = document.getElementById('p-link').value.trim();
+    const category = document.getElementById('p-category').value;
+
+    if(!title || !price || !image || !link){ alert('Rellena todos los campos.'); return; }
+
+    const newProd = { id: cryptoRandomId(), title, price, image, link, category };
+    products.unshift(newProd); // añade al inicio
+    saveProducts();
+    renderProducts();
+
+    // limpiar formulario
+    document.getElementById('product-form').reset();
+  }
+
+  function renderProducts(filterCat = 'todas'){
+    const grid = document.getElementById('products-grid');
+    grid.innerHTML = '';
+
+    const toShow = products.filter(p => (filterCat === 'todas' ? true : p.category === filterCat));
+
+    if(toShow.length === 0){
+      grid.innerHTML = '<div class="small">No hay productos para mostrar en esta categoría.</div>';
+      return;
+    }
+
+    toShow.forEach(p => {
+      const card = document.createElement('div');
+      card.className = 'card';
+      const img = document.createElement('img');
+      img.loading = 'lazy';
+      img.src = p.image;
+      img.alt = p.title;
+
+      const title = document.createElement('div');
+      title.className = 'product-title';
+      title.textContent = p.title;
+
+      const price = document.createElement('div');
+      price.className = 'price';
+      price.textContent = p.price;
+
+      const row = document.createElement('div');
+      row.style.display='flex';
+      row.style.justifyContent='space-between';
+      row.style.alignItems='center';
+      row.style.marginTop='auto';
+
+      const buy = document.createElement('a');
+      buy.className = 'buy-btn';
+      buy.textContent = 'Comprar en Temu';
+      buy.href = p.link;
+      buy.target = '_blank';
+      buy.rel = 'noopener noreferrer sponsored nofollow';
+
+      const meta = document.createElement('div');
+      meta.style.fontSize='13px';
+      meta.style.color='var(--muted)';
+      meta.textContent = p.category;
+
+      row.appendChild(meta);
+      row.appendChild(buy);
+
+      // actions: editar/eliminar (client-side)
+      const actions = document.createElement('div');
+      actions.style.display='flex';
+      actions.style.gap='8px';
+      actions.style.marginTop='8px';
+
+      const editBtn = document.createElement('button');
+      editBtn.textContent = 'Editar';
+      editBtn.onclick = () => editProduct(p.id);
+      const delBtn = document.createElement('button');
+      delBtn.textContent = 'Eliminar';
+      delBtn.onclick = () => { if(confirm('Eliminar producto?')){ deleteProduct(p.id); }};
+
+      actions.appendChild(editBtn);
+      actions.appendChild(delBtn);
+
+      card.appendChild(img);
+      card.appendChild(title);
+      card.appendChild(price);
+      card.appendChild(row);
+      card.appendChild(actions);
+      grid.appendChild(card);
+    });
+  }
+
+  function editProduct(id){
+    const prod = products.find(x => x.id === id);
+    if(!prod) return alert('Producto no encontrado');
+    document.getElementById('p-title').value = prod.title;
+    document.getElementById('p-price').value = prod.price;
+    document.getElementById('p-image').value = prod.image;
+    document.getElementById('p-link').value = prod.link;
+    document.getElementById('p-category').value = prod.category;
+
+    // eliminar la antigua entrada para que al "añadir" se reemplace
+    products = products.filter(x => x.id !== id);
+    saveProducts();
+    renderProducts();
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+
+  function deleteProduct(id){
+    products = products.filter(x => x.id !== id);
+    saveProducts();
+    renderProducts();
+  }
+
+  function filterCategory(cat){
+    renderProducts(cat);
+  }
+
+  function contactSubmit(){
+    const name = document.getElementById('c-name').value.trim();
+    const email = document.getElementById('c-email').value.trim();
+    const message = document.getElementById('c-message').value.trim();
+    const msgEl = document.getElementById('contact-msg');
+
+    if(!name || !email || !message){ msgEl.textContent = 'Por favor completa todos los campos.'; return; }
+
+    // Demo: en un sitio real enviarías esto a tu servidor o a un servicio como Formspree, EmailJS, Airtable, etc.
+    msgEl.textContent = 'Gracias, tu mensaje ha sido recibido (demo local).';
+    document.getElementById('c-name').value='';
+    document.getElementById('c-email').value='';
+    document.getElementById('c-message').value='';
+  }
+
+  function sharePage(which){
+    const url = encodeURIComponent(window.location.href);
+    const text = encodeURIComponent('Mira estas ofertas en DescubreOfertas.ec');
+    let link = '';
+    if(which === 'facebook') link = `https://www.facebook.com/sharer/sharer.php?u=${url}`;
+    if(which === 'twitter') link = `https://twitter.com/intent/tweet?text=${text}&url=${url}`;
+    if(which === 'wa') link = `https://api.whatsapp.com/send?text=${text}%20${url}`;
+    window.open(link,'_blank','noopener');
+  }
+
+  // utilidad: actualizar año y render inicial
+  document.getElementById('year').textContent = new Date().getFullYear();
+  renderProducts();
+
+  // Si deseas exportar los datos (CSV) o integrar un backend, puedo añadir funciones para eso.
+</script>
+
+</body>
+</html
